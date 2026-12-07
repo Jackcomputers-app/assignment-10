@@ -2,6 +2,11 @@
 
 A REST API for managing tasks with user authentication, built with Node.js, Express, and SQLite.
 
+# Viewed Deployed app
+
+View the app deployed on Render here:
+https://assignment-10-i43y.onrender.com/ 
+
 ## Features
 
 - User registration and authentication
